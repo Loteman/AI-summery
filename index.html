@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סיכום קורס AI Engineer</title>
+<meta name="claude:search" content="A Hebrew study site that summarizes AI Engineer course lectures: an introduction to Domain-Driven Design and a domain-driven data architecture from Kafka and Flink through an Iceberg lakehouse, Doris and Cube to BI dashboards and AI agents with MCP and RAG. Readers explore an interactive dark navy architecture diagram, open detail windows, step through data-flow scenarios, search a glossary and practise with flashcards and a quiz. Works like course notes or a study guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&family=Rubik:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="דף הבית">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="17" width="4.4" height="12" rx="1.5" fill="#3b4fd8"/><rect x="7" y="13" width="4.4" height="16" rx="1.5" fill="#4fc1c6"/><rect x="13" y="9" width="4.4" height="20" rx="1.5" fill="#f7e463"/><rect x="19" y="5" width="4.4" height="24" rx="1.5" fill="#f39a3b"/><rect x="25" y="1" width="4.4" height="28" rx="1.5" fill="#e8452c"/></svg>
+      <b>AI Engineer</b><span>סיכומי קורס</span>
+    </a>
+    <nav class="nav" aria-label="ניווט ראשי">
+      <a href="#home" data-nav="home">בית</a>
+      <a href="#ddd" data-nav="ddd">מבוא ל-DDD</a>
+      <a href="#data-arch" data-nav="data-arch">ארכיטקטורת דאטה</a>
+      <a href="#glossary" data-nav="glossary">מילון מושגים</a>
+      <a href="#practice" data-nav="practice">תרגול</a>
+    </nav>
+    <label class="srch">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg>
+      <input id="q" type="search" placeholder="חיפוש מושג…" aria-label="חיפוש מושג במילון" autocomplete="off">
+    </label>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ בית ============ -->
+<section data-view="home">
+  <div class="band hero">
+    <div class="wrap">
+      <p class="kicker">קורס AI Engineer · סיכומי הרצאות</p>
+      <h1>סיכום קורס AI Engineer</h1>
+      <p class="lead">החומר מההרצאות במקום אחד: עקרונות Domain-Driven Design, וארכיטקטורת דאטה מקצה לקצה — מאירוע גולמי במערכת המקור ועד דשבורד ניהולי ותשובה של סוכן AI.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="wrap">
+      <div class="pipe" id="pipe" role="group" aria-label="חמשת שלבי ארכיטקטורת הדאטה"></div>
+      <p class="hint">חמשת שלבי הארכיטקטורה מפרק 2. לחיצה על שלב או על רכיב פותחת את ההסבר המלא.</p>
+    </div>
+  </div>
+
+  <div class="band alt">
+    <div class="wrap">
+      <h2>הפרקים</h2>
+      <div class="lecs">
+        <article class="lec">
+          <p class="kicker">פרק 1</p>
+          <h3>מבוא ל-DDD</h3>
+          <p>איך בונים מערכת שמשקפת את העסק ולא את בסיס הנתונים: שפה משותפת, הקשרי תחום, הפרדת הלוגיקה העסקית מהתשתיות, ואבני הבניין הטקטיות — עם דוגמת קוד.</p>
+          <ul class="tags"><li>Ubiquitous Language</li><li>Bounded Context</li><li>Aggregate</li><li>Domain Events</li></ul>
+          <div class="lec-f"><a class="btn pri" href="#ddd">לסיכום הפרק</a><label class="done"><input type="checkbox" data-done="ddd"> סיימתי לחזור</label></div>
+        </article>
+        <article class="lec">
+          <p class="kicker">פרק 2</p>
+          <h3>ארכיטקטורת דאטה מונחית דומיין</h3>
+          <p>עשרה רכיבים בחמישה שלבים — Kafka, Flink, S3, Iceberg, Polaris, Doris, Cube, OpenAI SDK ו-BI — עם דיאגרמה אינטראקטיבית ומסלולי זרימה צעד אחר צעד.</p>
+          <ul class="tags"><li>Lakehouse</li><li>Semantic Layer</li><li>MCP</li><li>RAG</li></ul>
+          <div class="lec-f"><a class="btn pri" href="#data-arch">לסיכום הפרק</a><label class="done"><input type="checkbox" data-done="data-arch"> סיימתי לחזור</label></div>
+        </article>
+      </div>
+      <div class="tools">
+        <a class="tool" href="#glossary"><h3>מילון מושגים</h3><p id="tool-g">כל המושגים בעברית ובאנגלית, עם חיפוש וסינון לפי פרק.</p></a>
+        <a class="tool" href="#practice"><h3>תרגול</h3><p>כרטיסיות לשינון ומבחן אמריקאי עם הסבר לכל תשובה.</p></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ פרק 1: DDD ============ -->
+<section data-view="ddd" hidden>
+  <div class="band">
+    <div class="wrap lh">
+      <div>
+        <p class="kicker">פרק 1</p>
+        <h1>מבוא ל-DDD</h1>
+        <p class="lead">ארכיטקטורת המערכת צריכה לשקף את המציאות העסקית — לא את מבנה בסיס הנתונים ולא את הטכנולוגיה שבה משתמשים.</p>
+        <p>Domain-Driven Design (לעיתים מכונה בטעות Domain-Driven Architecture) היא גישה לפיתוח ולארכיטקטורת תוכנה שמתמקדת בהתאמה עמוקה של הקוד ומבנה המערכת לתחום העסקי (Domain) שהתוכנה משרתת. את הגישה טבע אריק אוונס (Eric Evans) בספרו המפורסם משנת 2003.</p>
+        <p>הרעיון המרכזי: במערכות מורכבות, האתגר האמיתי הוא לרוב לא הטכנולוגיה — אלא המורכבות העסקית.</p>
+        <div class="toc scroll" role="navigation" aria-label="בפרק הזה">
+          <button class="chip" data-go="ddd-core">עקרונות הליבה</button>
+          <button class="chip" data-go="ddd-blocks">אבני הבניין</button>
+          <button class="chip" data-go="ddd-code">דוגמת קוד</button>
+          <button class="chip" data-go="ddd-when">מתי להשתמש</button>
+          <button class="chip" data-go="ddd-sum">נקודות לחזרה</button>
+        </div>
+      </div>
+      <figure class="fig">
+        <svg class="bc" viewBox="0 0 640 400" role="img" aria-label="שלושה הקשרי תחום — מכירות, שילוח והנהלת חשבונות. בכל אחד מודל לקוח אחר, ומכירות מודיעה לשניים האחרים על תשלום באמצעות אירוע OrderPaid.">
+          <g class="ctx">
+            <rect x="400" y="70" width="220" height="260" rx="18"/>
+            <text class="ct" x="510" y="104">מכירות</text>
+            <rect class="mdl" x="416" y="122" width="188" height="192" rx="12"/>
+            <text class="mh" x="510" y="152">לקוח</text>
+            <text class="me" x="510" y="174">Customer</text>
+            <text class="mf" x="510" y="214">העדפות קנייה</text>
+            <text class="mf" x="510" y="246">הנחות ומבצעים</text>
+            <text class="mf" x="510" y="278">היסטוריית הזמנות</text>
+          </g>
+          <g class="ctx">
+            <rect x="20" y="20" width="220" height="170" rx="18"/>
+            <text class="ct" x="130" y="54">שילוח</text>
+            <rect class="mdl" x="36" y="70" width="188" height="104" rx="12"/>
+            <text class="mh" x="130" y="98">לקוח</text>
+            <text class="me" x="130" y="118">Customer</text>
+            <text class="mf" x="130" y="152">כתובת · טלפון</text>
+          </g>
+          <g class="ctx">
+            <rect x="20" y="210" width="220" height="170" rx="18"/>
+            <text class="ct" x="130" y="244">הנהלת חשבונות</text>
+            <rect class="mdl" x="36" y="260" width="188" height="104" rx="12"/>
+            <text class="mh" x="130" y="288">לקוח</text>
+            <text class="me" x="130" y="308">Customer</text>
+            <text class="mf" x="130" y="342">פרטי חיוב · יתרה</text>
+          </g>
+          <path class="ev" d="M400 150 H320 V105 H250"/>
+          <polygon class="ah" points="240,105 252,99 252,111"/>
+          <path class="ev" d="M400 250 H320 V295 H250"/>
+          <polygon class="ah" points="240,295 252,289 252,301"/>
+          <g class="pill"><rect x="270" y="114" width="100" height="26" rx="13"/><text x="320" y="127">OrderPaid</text></g>
+          <g class="pill"><rect x="270" y="260" width="100" height="26" rx="13"/><text x="320" y="273">OrderPaid</text></g>
+          <text class="cap" x="320" y="206">אירוע תחום</text>
+        </svg>
+        <figcaption>אותה מילה — "לקוח" — ושלושה מודלים שונים: בכל הקשר תחום יש רק את מה שהוא צריך. ההקשרים לא חולקים טבלה; מכירות מפרסמת אירוע OrderPaid, ושילוח והנהלת חשבונות מגיבים לו.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="band alt" id="ddd-core">
+    <div class="wrap">
+      <h2>שלושה עקרונות ליבה</h2>
+      <div class="grid3">
+        <article class="card">
+          <h3>שפה משותפת</h3>
+          <p class="en">Ubiquitous Language</p>
+          <p>מפתחים ומומחי תוכן עסקיים (Domain Experts) משתמשים באותם מונחים בדיוק. אם בעולם העסקי מדברים על "פוליסה", "תביעה" ו"חיתום" — אלה יהיו גם שמות המחלקות, הפונקציות והטבלאות בקוד, בלי תרגום למונחים טכניים גנריים.</p>
+          <p class="ex">בקוד: <code>Policy</code>, <code>Claim</code>, <code>underwrite()</code> — ולא <code>Record</code> או <code>process()</code>.</p>
+        </article>
+        <article class="card">
+          <h3>הקשרים תחומים</h3>
+          <p class="en">Bounded Contexts</p>
+          <p>העיקרון החשוב ביותר ברמה הארכיטקטונית. במקום מודל נתונים ענק ואחיד לכל הארגון, מחלקים את המערכת לגבולות ברורים — מכירות, שילוח, הנהלת חשבונות — ולכל הקשר יש מודל ושפה משלו.</p>
+          <p class="ex">"לקוח" במכירות מכיל העדפות קנייה והנחות; בשילוח — רק כתובת וטלפון. זה הבסיס לתכנון נכון של Microservices.</p>
+        </article>
+        <article class="card">
+          <h3>הפרדת הלוגיקה העסקית מתשתיות</h3>
+          <p class="en">Domain Layer</p>
+          <p>הקוד שמכיל את החוקים העסקיים צריך להיות נקי לחלוטין מתלות בבסיסי נתונים, בממשקי משתמש או בספריות חיצוניות.</p>
+          <p class="ex">לרוב מיושם יחד עם ארכיטקטורות כמו Hexagonal, Onion או Clean Architecture.</p>
+        </article>
+      </div>
+      <figure class="fig narrow">
+        <svg class="onion" viewBox="0 0 640 300" role="img" aria-label="שלוש שכבות מקוננות: תשתיות בחוץ, Application באמצע ו-Domain במרכז. החצים מראים שכל התלויות מצביעות פנימה אל הדומיין.">
+          <rect class="r1" x="8" y="8" width="624" height="284" rx="30"/>
+          <rect class="r2" x="92" y="58" width="456" height="184" rx="24"/>
+          <rect class="r3" x="150" y="108" width="340" height="84" rx="18"/>
+          <text class="rt" x="320" y="38">תשתיות: בסיס נתונים · UI · API · ספריות חיצוניות</text>
+          <text class="rt r2t" x="320" y="88">Application · תהליכי שימוש (Use Cases)</text>
+          <text class="ct2" x="320" y="143">Domain Layer — החוקים העסקיים</text>
+          <text class="rs" x="320" y="171">Entity · Value Object · Aggregate · Event</text>
+          <path class="ar" d="M24 150 H138"/><polygon class="ah2" points="148,150 136,144 136,156"/>
+          <path class="ar" d="M616 150 H502"/><polygon class="ah2" points="492,150 504,144 504,156"/>
+          <text class="bt" x="320" y="270">כל התלויות מצביעות פנימה — הדומיין לא מכיר אף שכבה חיצונית</text>
+        </svg>
+        <figcaption>כך נראית ההפרדה בפועל: אפשר להחליף בסיס נתונים, ממשק משתמש או ספרייה בלי לגעת בחוקים העסקיים.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="band" id="ddd-blocks">
+    <div class="wrap">
+      <h2>אבני הבניין הטכניות</h2>
+      <p class="lead">Tactical DDD: הדפוסים שמהם בונים את המודל בתוך כל הקשר תחום.</p>
+      <table class="stack tb">
+        <thead><tr><th>מושג</th><th>תפקיד במערכת</th><th>דוגמה</th></tr></thead>
+        <tbody>
+          <tr><td>ישות<span class="en">Entity</span></td><td>אובייקט שמוגדר על ידי מזהה ייחודי (ID) שנשאר קבוע לאורך זמן, גם אם הפרטים שלו משתנים.</td><td>משתמש, הזמנה, חשבון בנק.</td></tr>
+          <tr><td>אובייקט ערך<span class="en">Value Object</span></td><td>אובייקט שמוגדר אך ורק על ידי הערכים שלו, ללא ID, ואינו ניתן לשינוי (Immutable).</td><td>כתובת, טווח תאריכים, סכום כסף ומטבע.</td></tr>
+          <tr><td>מצרף<span class="en">Aggregate</span></td><td>קבוצה של ישויות ואובייקטי ערך שמטופלים כיחידה עסקית אחת, עם שורש (Aggregate Root) שרק דרכו מותר לבצע שינויים — כדי לשמור על חוקיות הנתונים.</td><td>הזמנה (השורש) שמכילה רשימה של פריטי הזמנה. אי אפשר להוסיף פריט בלי לעבור דרך ההזמנה.</td></tr>
+          <tr><td>אירועי תחום<span class="en">Domain Events</span></td><td>הודעות על משהו משמעותי שקרה בעולם העסקי, שמאפשרות לתקשר בין Bounded Contexts שונים בלי צימוד חזק (Coupling).</td><td>אירוע <code>OrderPaid</code> שמפעיל תהליך אריזה במערכת השילוח.</td></tr>
+          <tr><td>מאגר<span class="en">Repository</span></td><td>מנגנון שנותן אשליה שהאגרגטים שמורים בזיכרון, ומסתיר את השאילתות לבסיס הנתונים.</td><td><code>OrderRepository.save(order)</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="band alt" id="ddd-code">
+    <div class="wrap">
+      <h2>דוגמה בקוד: אגרגט הזמנה</h2>
+      <p class="lead">כל אבני הבניין בקובץ Python אחד. שימו לב שאין כאן אף שורת SQL — הדומיין נקי מתשתיות.</p>
+      <div class="codegrid">
+        <div class="code">
+          <header><span>order.py</span><button class="btn sm" data-copy="pycode">העתקה</button></header>
+<pre><code id="pycode">from dataclasses import dataclass, field
+from decimal import Decimal
+from typing import Protocol
+from uuid import UUID, uuid4
+
+
+@dataclass(frozen=True)
+class Money:  # Value Object: מוגדר רק לפי ערכיו, בלתי ניתן לשינוי
+    amount: Decimal
+    currency: str
+
+    def __add__(self, other: "Money") -&gt; "Money":
+        if other.currency != self.currency:
+            raise ValueError("Cannot add different currencies")
+        return Money(self.amount + other.amount, self.currency)
+
+
+@dataclass(frozen=True)
+class OrderPaid:  # Domain Event: משהו משמעותי שקרה בעסק
+    order_id: UUID
+    total: Money
+
+
+@dataclass
+class OrderItem:  # חלק מהאגרגט, נגיש רק דרך Order
+    sku: str
+    quantity: int
+    price: Money
+
+
+@dataclass
+class Order:  # Entity + Aggregate Root: כל שינוי עובר דרכו
+    id: UUID = field(default_factory=uuid4)
+    currency: str = "ILS"
+    items: list[OrderItem] = field(default_factory=list)
+    status: str = "draft"
+    events: list[OrderPaid] = field(default_factory=list)
+
+    def add_item(self, sku: str, quantity: int, price: Money) -&gt; None:
+        if self.status != "draft":
+            raise ValueError("Cannot change an order after payment")
+        if price.currency != self.currency:
+            raise ValueError("Price currency must match the order")
+        self.items.append(OrderItem(sku, quantity, price))
+
+    def total(self) -&gt; Money:
+        result = Money(Decimal("0"), self.currency)
+        for item in self.items:
+            result += Money(item.price.amount * item.quantity, self.currency)
+        return result
+
+    def pay(self) -&gt; None:
+        if not self.items:
+            raise ValueError("Cannot pay for an empty order")
+        self.status = "paid"
+        self.events.append(OrderPaid(self.id, self.total()))
+
+
+class OrderRepository(Protocol):  # Repository: מסתיר את בסיס הנתונים
+    def get(self, order_id: UUID) -&gt; Order: ...
+    def save(self, order: Order) -&gt; None: ...</code></pre>
+        </div>
+        <ul class="notes">
+          <li><b>Money — Value Object</b><code>frozen=True</code> הופך אותו לבלתי ניתן לשינוי, ושני סכומים עם אותם ערכים שווים זה לזה. חיבור מטבעות שונים נחסם כבר בדומיין.</li>
+          <li><b>Order — Entity ו-Aggregate Root</b>יש לו <code>id</code> קבוע לאורך כל חייו. פריטים נוספים רק דרך <code>add_item</code>, שאוכפת את החוקים: אין שינוי אחרי תשלום, ואין ערבוב מטבעות.</li>
+          <li><b>OrderPaid — Domain Event</b><code>pay()</code> לא קוראת למערכת השילוח. היא רושמת אירוע, והקשרי תחום אחרים מגיבים לו — בלי צימוד.</li>
+          <li><b>OrderRepository — Repository</b>ממשק בלבד. הדומיין לא יודע אם מאחוריו PostgreSQL, MongoDB או זיכרון; המימוש יושב בשכבת התשתיות.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="band" id="ddd-when">
+    <div class="wrap">
+      <h2>מתי כדאי להשתמש ב-DDD?</h2>
+      <div class="when">
+        <div class="yes">
+          <h3>מתאים מאוד</h3>
+          <ul>
+            <li>מערכות ליבה מורכבות עם הרבה חוקים עסקיים</li>
+            <li>תהליכים עסקיים שמשתנים לאורך הזמן</li>
+            <li>צוותים גדולים שעובדים במקביל</li>
+          </ul>
+          <ul class="tags"><li>פינטק</li><li>ביטוח</li><li>לוגיסטיקה מורכבת</li></ul>
+        </div>
+        <div class="no">
+          <h3>פחות מתאים: Over-engineering</h3>
+          <ul>
+            <li>מערכות פשוטות של יצירה, קריאה ועדכון נתונים בסיסיים (CRUD)</li>
+            <li>פרויקטים קטנים</li>
+            <li>מערכות שהאתגר בהן טכני גרידא</li>
+          </ul>
+          <ul class="tags"><li>עיבוד תמונה</li><li>צינורות נתונים</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band alt" id="ddd-sum">
+    <div class="wrap">
+      <h2>נקודות לחזרה</h2>
+      <ul class="keys">
+        <li>מתחילים מהעסק, לא מהטבלאות: אותם מונחים בשיחה, בקוד ובבסיס הנתונים.</li>
+        <li>לכל Bounded Context מודל ושפה משלו — "לקוח" במכירות הוא לא "לקוח" בשילוח.</li>
+        <li>החוקים העסקיים יושבים בשכבת הדומיין, נקיים מבסיסי נתונים, UI וספריות.</li>
+        <li>שינוי באגרגט עובר רק דרך השורש; הקשרים שונים מדברים דרך אירועי תחום.</li>
+        <li>DDD משתלם במערכות ליבה מורכבות. ב-CRUD פשוט הוא Over-engineering.</li>
+      </ul>
+      <div class="endrow">
+        <a class="btn pri" href="#data-arch">לפרק 2: ארכיטקטורת דאטה</a>
+        <a class="btn" href="#practice">לתרגול</a>
+        <label class="done"><input type="checkbox" data-done="ddd"> סיימתי לחזור על הפרק</label>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ פרק 2: ארכיטקטורת דאטה ============ -->
+<section data-view="data-arch" hidden>
+  <div class="band" id="arch-explorer">
+    <div class="wrap">
+      <p class="kicker">פרק 2</p>
+      <h1>ארכיטקטורת דאטה מונחית דומיין</h1>
+      <p class="lead">עשרה רכיבים בחמישה שלבים: הנתונים זורמים ממערכות המקור דרך Kafka ו-Flink אל Lakehouse פתוח, מתוחקרים ב-Doris, מקבלים משמעות עסקית ב-Cube — ומגיעים באותם מספרים בדיוק לדשבורד ולסוכן ה-AI.</p>
+      <div class="toc scroll" role="navigation" aria-label="בפרק הזה">
+        <button class="chip" data-go="arch-table">טבלאות סיכום</button>
+        <button class="chip" data-go="arch-ddd">הקשר ל-DDD</button>
+        <button class="chip" data-go="arch-img">הדיאגרמות מהסיכום</button>
+        <button class="chip" data-go="arch-sum">נקודות לחזרה</button>
+      </div>
+
+      <div class="explorer">
+        <div class="modes scroll" id="modes" role="toolbar" aria-label="מצב תצוגה"></div>
+        <div class="dfind">
+          <label class="srch">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg>
+            <input id="dq" type="search" placeholder="סימון בדיאגרמה: MCP, Parquet, אחסון…" aria-label="חיפוש וסימון רכיבים ומושגים בדיאגרמה" autocomplete="off">
+          </label>
+          <span class="mute" id="dqn"></span>
+        </div>
+        <div class="dia-wrap scroll">
+          <svg id="dia" viewBox="0 0 1240 600" role="group" aria-label="דיאגרמת הארכיטקטורה: חמישה שלבים ועשרה רכיבים, מחוברים בחצים מתויגים"></svg>
+        </div>
+        <div class="steppanel">
+          <div class="stepbar" id="stepbar"></div>
+          <p class="steptxt" id="steptxt">לחצו על רכיב, על כותרת של שלב או על תווית של חץ כדי לפתוח הסבר מפורט.</p>
+          <div class="stepnav" id="stepnav" hidden>
+            <button class="btn" id="sp">הקודם</button>
+            <span id="sc"></span>
+            <button class="btn pri" id="sn">הבא</button>
+          </div>
+        </div>
+        <div class="crow"><span>מושגים:</span><div class="chips" id="crow"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band alt" id="arch-table">
+    <div class="wrap">
+      <h2>טבלאות סיכום</h2>
+      <p class="lead">שתי הטבלאות מהסיכום: מהו כל רכיב ומושג, למה צריך אותו, ומה עוד חשוב לזכור. לחיצה על שם פותחת את חלון הפירוט.</p>
+      <h3 class="th3">רכיבי הארכיטקטורה</h3>
+      <table class="stack tb" id="ctable"></table>
+      <h3 class="th3">שאר המושגים, הפורמטים והפרוטוקולים</h3>
+      <table class="stack tb" id="ktable"></table>
+    </div>
+  </div>
+
+  <div class="band" id="arch-ddd">
+    <div class="wrap">
+      <h2>איך זה מתחבר ל-DDD</h2>
+      <p class="lead">העקרונות מפרק 1 חוזרים גם בעולם הנתונים.</p>
+      <div class="links">
+        <article><p class="from">מ-DDD: Bounded Context</p><h3>Topic לכל דומיין</h3><p>כל הקשר תחום מפרסם אירועים ל-Topics משלו ב-Kafka, עם סכמה ושפה משלו. הגבולות שהוגדרו בקוד ממשיכים גם בצנרת הנתונים.</p></article>
+        <article><p class="from">מ-DDD: Domain Events</p><h3>האירוע הוא החוזה</h3><p>אירוע כמו OrderPaid, שמחבר בין מכירות לשילוח, הוא גם הנתון הגולמי שזורם ל-Kafka ומשם ל-Lakehouse. אותו אירוע משרת את המערכת התפעולית ואת האנליטיקה.</p></article>
+        <article><p class="from">מ-DDD: Ubiquitous Language</p><h3>השכבה הסמנטית היא השפה המשותפת</h3><p>Cube מגדיר מדדים במונחים העסקיים — "הכנסה", "נטישה" — פעם אחת לכל הארגון. אנליסטים וסוכני AI מדברים באותה שפה, כמו מפתחים ומומחי תוכן.</p></article>
+        <article><p class="from">מ-DDD: הפרדה מתשתיות</p><h3>פורמטים פתוחים</h3><p>כמו שהדומיין לא תלוי בבסיס הנתונים, הנתונים לא תלויים במנוע: Parquet, Iceberg וקטלוג REST מאפשרים להחליף או להוסיף מנוע בלי לשבור את המודל.</p></article>
+      </div>
+    </div>
+  </div>
+
+  <div class="band alt" id="arch-img">
+    <div class="wrap">
+      <h2>הדיאגרמות מקובץ הסיכום</h2>
+      <p class="lead">שתי הדיאגרמות המקוריות מהסיכום, כפי שהן. הדיאגרמה האינטראקטיבית למעלה בנויה לפי השנייה. לחיצה על תמונה פותחת אותה בגודל מלא.</p>
+      <div class="gal">
+        <figure class="fig"><a href="img/diagram-stages.png" target="_blank" rel="noopener"><img src="img/diagram-stages.png" width="1344" height="756" loading="lazy" alt="דיאגרמה כהה בחמישה שלבים: קליטה והזרמה, אחסון ו-Lakehouse, מסד אנליטי בזמן אמת, שכבה סמנטית, וצריכה ו-AI, עם עשרת הרכיבים הממוספרים והחצים ביניהם"></a><figcaption>חמשת השלבים ועשרת הרכיבים הממוספרים, עם התוויות על החצים.</figcaption></figure>
+        <figure class="fig"><a href="img/diagram-light.png" target="_blank" rel="noopener"><img src="img/diagram-light.png" width="1344" height="756" loading="lazy" alt="דיאגרמה בהירה בארבעה אזורים: קליטה והזרמה, אחסון וקטלוג, אנליטיקה בזמן אמת, ושכבה סמנטית ו-BI, עם OpenAI SDK ו-RAG"></a><figcaption>הגרסה הראשונה, בארבעה אזורים. שימו לב: המספור בתוך הכרטיסים כאן שונה מהמספור שבעיגולים.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="band" id="arch-sum">
+    <div class="wrap">
+      <h2>נקודות לחזרה</h2>
+      <ul class="keys">
+        <li>חמישה שלבים: קליטה, אחסון, אנליטיקה, סמנטיקה וצריכה. כל שלב מוסיף אמינות או משמעות.</li>
+        <li>Lakehouse פתוח = S3 + Parquet + Iceberg + Polaris: אמינות של מסד נתונים בעלות של אחסון אובייקטים.</li>
+        <li>Doris הוא מנוע השאילתות המהיר — גם SQL אנליטי וגם חיפוש וקטורי.</li>
+        <li>Cube הוא מקור האמת למדדים: הדשבורד והסוכן רואים את אותם מספרים.</li>
+        <li>AI שמבוסס על נתונים: MCP נותן למודל הקשר וכלים, ו-RAG מכניס מידע עדכני לפרומפט ומונע הזיות.</li>
+      </ul>
+      <div class="endrow">
+        <a class="btn pri" href="#practice">לתרגול</a>
+        <a class="btn" href="#glossary">למילון המושגים</a>
+        <label class="done"><input type="checkbox" data-done="data-arch"> סיימתי לחזור על הפרק</label>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ מילון מושגים ============ -->
+<section data-view="glossary" hidden>
+  <div class="band">
+    <div class="wrap">
+      <h1>מילון מושגים</h1>
+      <p class="lead">כל המושגים מכל הפרקים במקום אחד. אפשר לחפש בעברית או באנגלית.</p>
+      <div class="gtools">
+        <label class="srch">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg>
+          <input id="gq" type="search" placeholder="למשל: Aggregate, קטלוג, RAG" aria-label="חיפוש במילון" autocomplete="off">
+        </label>
+        <div class="chips" id="gf" role="group" aria-label="סינון לפי פרק">
+          <button class="chip" data-gl="all" aria-pressed="true">הכול</button>
+          <button class="chip" data-gl="ddd" aria-pressed="false">מבוא ל-DDD</button>
+          <button class="chip" data-gl="data-arch" aria-pressed="false">ארכיטקטורת דאטה</button>
+        </div>
+      </div>
+      <p class="mute" id="gcount"></p>
+      <div class="glist" id="glist"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ תרגול ============ -->
+<section data-view="practice" hidden>
+  <div class="band">
+    <div class="wrap">
+      <h1>תרגול</h1>
+      <p class="lead">כרטיסיות לשינון מושגים, ומבחן אמריקאי קצר על שני הפרקים.</p>
+      <h2>כרטיסיות</h2>
+      <div class="fc">
+        <div class="chips" id="ff" role="group" aria-label="סינון כרטיסיות לפי פרק">
+          <button class="chip" data-fl="all" aria-pressed="true">כל המושגים</button>
+          <button class="chip" data-fl="ddd" aria-pressed="false">מבוא ל-DDD</button>
+          <button class="chip" data-fl="data-arch" aria-pressed="false">ארכיטקטורת דאטה</button>
+        </div>
+        <button class="fcard" id="fcard" aria-live="polite"><span id="fc-front"></span><span id="fc-back" hidden></span></button>
+        <div class="fcnav">
+          <button class="btn" id="fc-prev">הקודם</button>
+          <button class="btn pri" id="fc-flip">הפיכה</button>
+          <button class="btn" id="fc-next">הבא</button>
+          <span class="grow mute" id="fc-pos"></span>
+          <button class="btn" id="fc-k" aria-pressed="false">ידוע לי</button>
+          <button class="btn" id="fc-shuf">ערבוב</button>
+        </div>
+        <p class="mute" id="fc-known"></p>
+      </div>
+    </div>
+  </div>
+  <div class="band alt">
+    <div class="wrap">
+      <h2>מבחן עצמי</h2>
+      <div class="qhead"><p id="qscore"></p><div class="qbar"><span id="qbar"></span></div><button class="btn" id="qreset">התחלה מחדש</button></div>
+      <ol class="quiz" id="quiz"></ol>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">סיכום אישי לקורס AI Engineer · מבוסס על חומרי ההרצאות · עודכן בדצמבר 2026</div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <div class="dlg">
+    <header>
+      <span class="k" id="dlg-k"></span>
+      <button class="x" id="dlg-x" aria-label="סגירה"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </header>
+    <nav class="stg" id="dlg-st" aria-label="מעבר בין חמשת השלבים"></nav>
+    <h2 id="dlg-t"></h2>
+    <p class="sub" id="dlg-s"></p>
+    <dl id="dlg-b"></dl>
+    <div class="rel" id="dlg-r"></div>
+    <footer>
+      <button class="btn" id="dlg-p">הקודם</button>
+      <span id="dlg-c"></span>
+      <button class="btn" id="dlg-n">הבא</button>
+    </footer>
+  </div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
